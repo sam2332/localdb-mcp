@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "localdb-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["d:/MCP HOLE/localdb-mcp/build/index.js"]
+    }
+  }
+}
